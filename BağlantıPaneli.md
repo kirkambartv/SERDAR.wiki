@@ -23,7 +23,6 @@
 ## 🧰 Resmi İşlemler & Yönetim
 - [Yargıtay Elektronik Hizmetler](https://www.yargitay.gov.tr/)
 - [TKGM Personel Görüş](https://personelgorus.tkgm.gov.tr/)
-- [Apartman Yönetim Sistemi](https://www.siteyonetim.com/)
 - [192.168.1.1 – Modem Arayüzü](http://192.168.1.1)
 - [Mwlogin.net – Modem Giriş](http://mwlogin.net)
 
